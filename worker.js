@@ -1,4 +1,4 @@
-
+// SAN THIT MARKET PRICE
 export default {
   async fetch(request) {
     const corsHeaders = {
